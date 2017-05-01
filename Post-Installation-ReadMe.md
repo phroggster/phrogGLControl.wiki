@@ -1,8 +1,8 @@
 ## To add a new phrogGLControl in Visual Studio:
 1. Build your project.
-2. Open a designable component, then right-click in the "Toolbox" panel, and click "Chose Items...".
-3. Click the "Browse..." button, and select the phrogGLControl.dll file from your project's bin\$(Configuration) folder.
-4. Click OK to dismiss the dialog, then drag and drop a GLControl from the toolbox.
+2. Open a designable component, then right-click in the `Toolbox` panel, and click `Chose Items...`.
+3. Click the `Browse...` button, and select the `phrogGLControl.dll` file from your project's `bin\$(Configuration)` folder.
+4. Click `OK` to dismiss the dialog, then drag and drop a phrogGLControl from the toolbox.
 
 ## Starting Out
 Check out the OpenTK documentation for information on how to actually use this Control in practice.
@@ -16,9 +16,7 @@ Typically, you will want to hook in to the phrogGLControl.Load and phrogGLContro
 private void phrogGLControl1_Load(object sender, EventArgs e)
 {
     phrogGLControl1.Load -= phrogGLControl1_Load;   // I like early cleanup, but this isn't really necessary
-
     // Code to initialize GL would go here (load shaders, generate some buffers, etc)
-
     phrogGLControl1.Paint += phrogGLControl1_Paint; // Then attach to the paint event here.
 }
 ```
